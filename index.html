@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Weather Tracker Bloom 🌸</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="blob"></div>
+<div class="blob2"></div>
+
+<div class="container">
+
+    <h1>Weather Tracker Bloom 🌸</h1>
+
+    <div class="parent-card">
+
+        <div class="card">
+            <h3>🔍 Search City</h3>
+
+            <div class="input-group">
+                <input id="cityInput" placeholder="Delhi, Paris... 💭">
+                <button id="searchBtn">Go 💖</button>
+            </div>
+
+            <h3>🕘 History</h3>
+            <div class="history" id="history"></div>
+        </div>
+
+        <div class="card">
+            <h3>🌈 Weather Info</h3>
+
+            <div id="weather"></div>
+
+            <div class="empty-state" id="empty">
+                <img src="https://cdn-icons-png.flaticon.com/512/414/414825.png">
+                <p>Search a city and let the sky talk to you ☁️✨</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
